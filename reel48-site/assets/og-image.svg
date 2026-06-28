@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#1a1a1f"/>
+      <stop offset="100%" stop-color="#0a0a0c"/>
+    </radialGradient>
+    <linearGradient id="streak" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8FF3A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E8FF3A" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#E8FF3A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="180" width="1200" height="2" fill="url(#streak)"/>
+  <rect x="0" y="470" width="1200" height="2" fill="url(#streak)" opacity="0.5"/>
+
+  <text x="80" y="120" font-family="Impact, 'Arial Black', sans-serif" font-size="40" font-weight="900" fill="#E8FF3A" letter-spacing="2">REEL48</text>
+
+  <text x="80" y="320" font-family="Impact, 'Arial Black', sans-serif" font-size="92" font-weight="900" fill="#FFFFFF" letter-spacing="-2">REEL CHE FERMANO</text>
+  <text x="80" y="410" font-family="Impact, 'Arial Black', sans-serif" font-size="92" font-weight="900" fill="#FFFFFF" letter-spacing="-2">LO SCROLL.</text>
+
+  <text x="80" y="510" font-family="Impact, 'Arial Black', sans-serif" font-size="92" font-weight="900" fill="#E8FF3A" letter-spacing="-2">PRONTI IN 48H.</text>
+
+  <text x="900" y="120" font-family="Arial, sans-serif" font-size="20" fill="#C9C9CF">reel48.studio</text>
+
+  <text x="1080" y="580" font-family="Impact, 'Arial Black', sans-serif" font-size="500" font-weight="900" fill="#E8FF3A" opacity="0.08" text-anchor="end" letter-spacing="-20">48</text>
+</svg>

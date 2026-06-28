@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Termini — Reel48</title>
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .legal { max-width: 760px; margin: 0 auto; padding: 80px var(--pad-x); }
+    .legal h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(40px, 6vw, 64px); text-transform: uppercase; line-height: 1; margin-bottom: 12px; letter-spacing: -0.5px; }
+    .legal .updated { color: var(--ink-dim); font-size: 14px; margin-bottom: 40px; }
+    .legal h2 { font-family: var(--font-display); font-weight: 400; font-size: 24px; text-transform: uppercase; margin: 36px 0 14px; color: var(--accent); }
+    .legal p, .legal li { color: var(--ink-mid); margin-bottom: 14px; font-size: 16px; }
+    .legal ul { padding-left: 22px; }
+    .legal a { color: var(--accent); text-decoration: underline; }
+    .legal-back { display: inline-block; margin-bottom: 30px; color: var(--ink-mid); font-size: 14px; }
+    .legal-back:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">
+      <span class="logo-reel">Reel</span><span class="logo-48">48</span>
+    </a>
+    <a href="index.html#contatti" class="btn btn-primary btn-sm">Scrivimi</a>
+  </header>
+
+  <main class="legal">
+    <a href="index.html" class="legal-back">← Torna alla home</a>
+    <h1>Termini di servizio</h1>
+    <p class="updated">Ultimo aggiornamento: <span id="d">—</span></p>
+
+    <p>I seguenti termini regolano l'uso del sito Reel48 e l'erogazione dei servizi di produzione video.</p>
+
+    <h2>Servizio</h2>
+    <p>Reel48 produce reel e trailer promozionali generati con strumenti di intelligenza artificiale, consegnati in formato verticale (9:16) ottimizzato per Instagram Reels e TikTok. La consegna avviene tipicamente entro 48 ore lavorative dalla ricezione del materiale completo del cliente (foto, logo, brief).</p>
+
+    <h2>Ordini e pagamenti</h2>
+    <p>Il sito non gestisce pagamenti diretti. Dopo il primo contatto e l'accordo via Instagram, X o email, l'incarico viene formalizzato tramite link di pagamento sicuro (PayPal o equivalente) oppure bonifico bancario. Il lavoro inizia a pagamento ricevuto.</p>
+
+    <h2>Revisioni</h2>
+    <p>Ogni pacchetto include il numero di revisioni indicato in fase di vendita. Le revisioni riguardano la versione consegnata (testi, musica, transizioni). Modifiche sostanziali al concept o nuove foto/scene comportano un nuovo preventivo.</p>
+
+    <h2>Materiali del cliente</h2>
+    <p>Il cliente garantisce di possedere i diritti sulle foto, sui loghi e sui contenuti forniti. Reel48 declina ogni responsabilità per l'uso di materiali per cui il cliente non sia titolare dei diritti.</p>
+
+    <h2>Diritti sul prodotto finito</h2>
+    <p>A pagamento ricevuto, il cliente può usare il reel consegnato sui propri canali (social, ads, sito) senza limiti temporali. Reel48 si riserva il diritto di mostrare il lavoro nel proprio portfolio salvo accordo contrario scritto.</p>
+
+    <h2>Recesso</h2>
+    <p>In caso di disdetta prima della consegna, viene trattenuto un importo proporzionale al lavoro svolto. Dopo la consegna del primo draft non è previsto rimborso, salvo accordi specifici.</p>
+
+    <h2>Limitazione di responsabilità</h2>
+    <p>Reel48 garantisce qualità professionale del prodotto consegnato ma non può garantire risultati specifici di marketing (numero di clienti, visualizzazioni, vendite), che dipendono da numerosi fattori esterni.</p>
+
+    <h2>Foro competente</h2>
+    <p>Per qualsiasi controversia è competente il foro del luogo di residenza del consumatore se in Italia, o il foro del titolare in altri casi previsti dalla legge.</p>
+
+    <h2>Contatti</h2>
+    <p>Per ogni richiesta: <a href="mailto:reel48.4you@gmail.com">reel48.4you@gmail.com</a>.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Reel48</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("d").textContent = new Date().toLocaleDateString("it-IT", { year: "numeric", month: "long", day: "numeric" });
+  </script>
+</body>
+</html>
